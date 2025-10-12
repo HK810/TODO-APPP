@@ -111,6 +111,48 @@
             font-style: italic;
             padding: 40px;
         }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 600px) {
+        body {
+            margin: 20px;
+            padding: 10px;
+        }
+        .container {
+            padding: 20px;
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        .input-section {
+            flex-direction: column;
+            gap: 12px;
+        }
+        input, button {
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 15px;
+            padding: 10px 14px;
+        }
+        li {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .todo-text {
+            font-size: 15px;
+            word-break: break-word;
+        }
+        .delete-btn {
+            width: 30%;
+            box-sizing: border-box;
+            font-size: 15px;
+            padding: 10px 14px;
+        }
+    }
+
     </style>
 </head>
 <body>
